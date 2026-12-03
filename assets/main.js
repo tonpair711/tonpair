@@ -207,7 +207,10 @@
         if (done) return;
         done = true;
         if (btn) { btn.disabled = false; btn.textContent = label; }
-        if (success) { show(ok); form.reset(); }
+        if (success) {
+          if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { topic: payload.topic, page_path: location.pathname });
+          show(ok); form.reset();
+        }
         else { show(fallback); openMail(); }
       }
       // 端點沒回應就別讓使用者一直等，8 秒後改走 mailto
@@ -621,4 +624,59 @@
     var done = function () { btn.textContent = '已複製連結'; setTimeout(function () { btn.textContent = '分享這篇'; }, 2000); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(data.url).then(done, function () {});
   });
+})();
+
+/* Google Analytics 4＋聯絡按鈕點擊事件（仿照 company/hunglun2026 的做法）
+   GA_ID 留空＝完全不載入、不送任何資料；Steve 建好 GA4 資源後把「G-」開頭的評估 ID 填進來，並升 main.js 版號。
+   事件：line_click／line_id_copy／phone_click／email_click／map_click／social_click／form_click／generate_lead
+   參數 placement：fab（右下浮動鈕）／footer／content；device：mouse／touch */
+(function () {
+  var GA_ID = '';
+  if (!GA_ID || !/(^|\.)tonpair\.com$/.test(location.hostname)) return; // 本機與 .pages.dev 不記，避免混進統計數字
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', GA_ID);
+  // 等頁面載完才下載 gtag.js（約 178KB），不跟首屏搶頻寬；載入前的呼叫已排進 dataLayer，不會掉資料
+  function loadGtag() {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'complete') loadGtag();
+  else window.addEventListener('load', function () { setTimeout(loadGtag, 0); });
+
+  var mouse = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  function eventFor(el) {
+    var c = el.closest('.fc-copy');
+    if (c) return (c.getAttribute('data-copy') || '').charAt(0) === '@' ? 'line_id_copy' : null;
+    var a = el.closest('a');
+    if (!a) return null;
+    var h = a.getAttribute('href') || '';
+    if (/lin\.ee|line\.me/.test(h)) return 'line_click';
+    if (/^tel:/.test(h)) return 'phone_click';
+    if (/^mailto:|mail\.google\.com/.test(h)) return 'email_click';
+    if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|g\.page/.test(h)) return 'map_click';
+    if (/facebook\.com|instagram\.com/.test(h)) return 'social_click';
+    if (/^(\.\.\/)*(\/)?(contact|audit|partner)(\?|$|\/)/.test(h)) return 'form_click';
+    return null;
+  }
+  function placementFor(el) {
+    if (el.closest('.contact-fab')) return 'fab';
+    if (el.closest('footer, .site-footer')) return 'footer';
+    return 'content';
+  }
+  document.addEventListener('click', function (e) {
+    if (!e.target || !e.target.closest || typeof window.gtag !== 'function') return;
+    var name = eventFor(e.target);
+    if (!name) return;
+    var a = e.target.closest('a');
+    window.gtag('event', name, {
+      placement: placementFor(e.target),
+      device: mouse ? 'mouse' : 'touch',
+      page_path: location.pathname,
+      target_path: (a && a.getAttribute('href')) || ''
+    });
+  }, true);
 })();
