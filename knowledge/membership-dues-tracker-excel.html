@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><script>try{if(!sessionStorage.getItem("plseen")){sessionStorage.setItem("plseen","1");document.documentElement.classList.add("pl-on")}}catch(e){}</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function(){try{if(localStorage.getItem('amp-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<title>會費收繳表 Excel 範本下載：自動標出誰沒繳｜對頻設計</title>
+<meta name="description" content="協會、社團、家長會可以直接用的會費收繳表 Excel 範本，免費下載免留資料。填繳費日就自動變成已繳，過期限自動標逾期，並統計已收金額與未繳人數。">
+<link rel="canonical" href="https://tonpair.com/knowledge/membership-dues-tracker-excel">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg?v=5">
+<link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png?v=5">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="對頻設計">
+<meta property="og:title" content="會費收繳表 Excel 範本下載：自動標出誰沒繳｜對頻設計">
+<meta property="og:description" content="協會、社團、家長會可以直接用的會費收繳表 Excel 範本，免費下載免留資料。填繳費日就自動變成已繳，過期限自動標逾期，並統計已收金額與未繳人數。">
+<meta property="og:url" content="https://tonpair.com/knowledge/membership-dues-tracker-excel">
+<meta property="og:image" content="https://tonpair.com/assets/og/og-image.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="會費收繳表 Excel 範本下載：自動標出誰沒繳｜對頻設計">
+<meta name="twitter:description" content="協會、社團、家長會可以直接用的會費收繳表 Excel 範本，免費下載免留資料。填繳費日就自動變成已繳，過期限自動標逾期，並統計已收金額與未繳人數。">
+<meta name="twitter:image" content="https://tonpair.com/assets/og/og-image.png">
+
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=27" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=32">
+<script defer src="../assets/main.js?v=18"></script>
+<script defer src="../assets/search.js?v=2"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "會費收繳表 Excel 範本：自動標出誰還沒繳",
+  "description": "協會、社團、家長會可以直接用的會費收繳表 Excel 範本，免費下載免留資料。填繳費日就自動變成已繳，過期限自動標逾期，並統計已收金額與未繳人數。",
+  "url": "https://tonpair.com/knowledge/membership-dues-tracker-excel",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tonpair.com/knowledge/membership-dues-tracker-excel"
+  },
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "inLanguage": "zh-Hant-TW",
+  "author": {
+    "@id": "https://tonpair.com/#organization"
+  },
+  "publisher": {
+    "@id": "https://tonpair.com/#organization"
+  },
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://tonpair.com/knowledge/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "name": "會費收繳表 Excel 範本：自動標出誰還沒繳",
+  "url": "https://tonpair.com/knowledge/membership-dues-tracker-excel",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "會費收繳表 Excel 範本：自動標出誰還沒繳",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "會費收繳表至少要有會員編號、姓名、年度、應繳金額、期限、繳費日、付款方式、轉帳末五碼和狀態九個欄位。狀態用公式判斷：有填繳費日是已繳，沒填又過期限是逾期。這份 Excel 範本已經把公式寫好，可以免費下載，不用留資料。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "會員名冊要有哪些欄位？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "會員編號、姓名、電話、Email、標籤、會籍起算日和到期日就夠用。編號要固定，之後不管換人接手或換系統，都靠它對資料。 不建議放身分證字號。會費管理用不到，檔案外流時卻會變成很大的麻煩。真的因為其他業務需要，請另外存一份並設密碼。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "電話開頭的 0 不見了怎麼辦？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Excel 會把 0912345678 當成數字，自動去掉開頭的 0。範本已經把電話欄設成文字格式。如果是從別的檔案貼過來，請用「選擇性貼上」只貼值，格式才不會被蓋掉。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎麼快速找出還沒繳的人？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在「會費收繳」點狀態欄的篩選箭頭，只勾「逾期」和「未繳」。催繳訊息可以參考<a class='text-brand-mid font-bold hover:underline' href='membership-dues-reminder'>五則會費催繳範本</a>。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "明年要重新做一份嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不用。同一張表往下加新年度的列就好，年度欄可以篩選。每年另存一個檔案的話，要查某位會員過去三年有沒有繳，就得開三個檔。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Excel 用到什麼程度該換系統？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有兩個人以上同時要改、催繳要花掉整個晚上，或換屆後沒人看得懂上一任的檔案，就可以考慮了。如果都還沒發生，繼續用 Excel 沒有問題。 這份名冊的欄位跟我們的<a class='text-brand-mid font-bold hover:underline' href='../services/association-membership'>對頻會員通</a>匯入格式相同，之後想換可以直接帶過去。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://tonpair.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "店家知識庫",
+      "item": "https://tonpair.com/knowledge/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "協會與社團會費",
+      "item": "https://tonpair.com/knowledge/topic/association"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "會費收繳表 Excel 範本",
+      "item": "https://tonpair.com/knowledge/membership-dues-tracker-excel"
+    }
+  ]
+}
+</script>
+</head>
+<body><!--email_off-->
+<a class="skip-link" href="#main">跳到主要內容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img src="../assets/logo/synchord-mark.svg" alt="" width="34" height="34">
+      <span class="brand-text"><span class="brand-zh">對頻設計</span><span class="brand-en">tonpair</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主導覽">
+      <a href="../about">關於我們</a>
+      <a href="../services">服務項目</a>
+      <a href="../portfolio">案例</a>
+      <a href="./">常見問題</a>
+      <a href="../google-education">Google 認證</a>
+      <a href="../resources/">資源分享</a>
+      <a href="../contact">聯絡我們</a>
+    </nav>
+    <a class="nav-cta" href="../audit">免費官網健檢</a>
+    <button class="theme-toggle" id="searchToggle" type="button" aria-label="搜尋"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3" stroke-linecap="round"/></svg></button>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="切換深色模式">☾</button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="開關選單">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">首頁</a> ／ <a href="./">店家知識庫</a> ／ <a href="topic/association">協會與社團會費</a> ／ 會費收繳表 Excel 範本</p>
+    <span class="eyebrow">ASSOCIATION</span>
+    <h1 class="keep">會費收繳表 Excel 範本：自動標出誰還沒繳</h1>
+    <p class="keep">這份範本有會員名冊、會費收繳和統計三張工作表。填上繳費日，狀態就會變成「已繳」。過了期限還空著的，自動變成「逾期」。</p>
+    <p class="page-meta">最後更新：<time datetime="2026-12-24">2026 年 12 月 24 日</time>　·　對頻設計</p>
+  </div>
+</section>
+
+
+<section class="section" style="padding-top:0;padding-bottom:0">
+  <div class="wrap-narrow">
+    <nav class="faq-jump reveal" aria-label="常見問題快速跳轉">
+      <span class="faq-jump-label">常見問題</span>
+        <a href="#faq-1">會員名冊要有哪些欄位？</a>
+        <a href="#faq-2">電話開頭的 0 不見了怎麼辦？</a>
+        <a href="#faq-3">怎麼快速找出還沒繳的人？</a>
+        <a href="#faq-4">明年要重新做一份嗎？</a>
+        <a href="#faq-5">Excel 用到什麼程度該換系統？</a>
+    </nav>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap-narrow">
+    <div class="prose">
+      <div class="notice reveal" style="margin-top:0;max-width:none">
+        <strong style="display:block;color:var(--text);margin-bottom:8px">先講結論</strong>
+        <p class="keep answer-line"><strong>會費收繳表至少要有會員編號、姓名、年度、應繳金額、期限、繳費日、付款方式、轉帳末五碼和狀態九個欄位。狀態用公式判斷：有填繳費日是已繳，沒填又過期限是逾期。這份 Excel 範本已經把公式寫好，可以免費下載，不用留資料。</strong></p>
+        <p class="keep"><a class='btn btn-primary btn-sm' href='../assets/downloads/dues-tracker-template.xlsx' download='會費收繳表範本.xlsx'>下載會費收繳表（Excel）</a></p>
+        <p class="keep">檔案裡有三筆示範資料，刪掉就能用。用 Google 試算表打開也可以，上傳到雲端硬碟再開啟就好。</p>
+      </div>
+
+      <div class="cmp-wrap reveal">
+        <table class="cmp-table">
+          <caption>三張工作表各放什麼</caption>
+          <thead><tr><td></td><th scope="col">內容</th><th scope="col">你要填的</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">會員名冊</th><td>一位會員一列，編號不重複</td><td>編號、姓名、電話、Email、標籤、會籍起訖日</td></tr>
+            <tr><th scope="row">會費收繳</th><td>一位會員每期一列</td><td>編號、年度、應繳金額、期限，收到錢再填繳費日</td></tr>
+            <tr><th scope="row">統計</th><td>應收、已收、未繳人數、逾期人數</td><td>不用填，公式會算</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="reveal" style="border-top:none;padding-top:0">使用方法與常見問題</h2>
+      <div class="faq reveal">
+      <details class="faq-item" id="faq-0">
+        <summary>會費收繳表 Excel 範本：自動標出誰還沒繳</summary>
+        <div class="faq-a">
+          <p class="keep">會費收繳表至少要有會員編號、姓名、年度、應繳金額、期限、繳費日、付款方式、轉帳末五碼和狀態九個欄位。狀態用公式判斷：有填繳費日是已繳，沒填又過期限是逾期。這份 Excel 範本已經把公式寫好，可以免費下載，不用留資料。</p>
+        </div>
+      </details>
+      <details class="faq-item" id="faq-1">
+        <summary>會員名冊要有哪些欄位？</summary>
+        <div class="faq-a">
+          <p class="keep">會員編號、姓名、電話、Email、標籤、會籍起算日和到期日就夠用。編號要固定，之後不管換人接手或換系統，都靠它對資料。</p>
+          <p class="keep">不建議放身分證字號。會費管理用不到，檔案外流時卻會變成很大的麻煩。真的因為其他業務需要，請另外存一份並設密碼。</p>
+        </div>
+      </details>
+      <details class="faq-item" id="faq-2">
+        <summary>電話開頭的 0 不見了怎麼辦？</summary>
+        <div class="faq-a">
+          <p class="keep">Excel 會把 0912345678 當成數字，自動去掉開頭的 0。範本已經把電話欄設成文字格式。如果是從別的檔案貼過來，請用「選擇性貼上」只貼值，格式才不會被蓋掉。</p>
+        </div>
+      </details>
+      <details class="faq-item" id="faq-3">
+        <summary>怎麼快速找出還沒繳的人？</summary>
+        <div class="faq-a">
+          <p class="keep">在「會費收繳」點狀態欄的篩選箭頭，只勾「逾期」和「未繳」。催繳訊息可以參考<a class='text-brand-mid font-bold hover:underline' href='membership-dues-reminder'>五則會費催繳範本</a>。</p>
+        </div>
+      </details>
+      <details class="faq-item" id="faq-4">
+        <summary>明年要重新做一份嗎？</summary>
+        <div class="faq-a">
+          <p class="keep">不用。同一張表往下加新年度的列就好，年度欄可以篩選。每年另存一個檔案的話，要查某位會員過去三年有沒有繳，就得開三個檔。</p>
+        </div>
+      </details>
+      <details class="faq-item" id="faq-5">
+        <summary>Excel 用到什麼程度該換系統？</summary>
+        <div class="faq-a">
+          <p class="keep">有兩個人以上同時要改、催繳要花掉整個晚上，或換屆後沒人看得懂上一任的檔案，就可以考慮了。如果都還沒發生，繼續用 Excel 沒有問題。</p>
+          <p class="keep">這份名冊的欄位跟我們的<a class='text-brand-mid font-bold hover:underline' href='../services/association-membership'>對頻會員通</a>匯入格式相同，之後想換可以直接帶過去。</p>
+        </div>
+      </details>
+      </div>
+
+      <div class="prose-cta reveal">
+        <h3>表格開始管不住的時候</h3>
+        <p class="keep">對頻會員通可以一次替全部會員開繳費單、用 LINE 通知和催繳。<a class='text-brand-mid font-bold hover:underline' href='https://crm.tonpair.com/'>打開試用</a>不用註冊，裡面是假資料。想知道適不適合你們，也可以直接問。</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a class="btn btn-primary btn-sm" href="../contact?topic=%E5%B0%8D%E9%A0%BB%E6%9C%83%E5%93%A1%E9%80%9A%EF%BC%88%E6%9C%83%E5%93%A1%E8%88%87%E6%9C%83%E8%B2%BB%E7%B3%BB%E7%B5%B1%EF%BC%89">預約免費諮詢</a>
+          <a class="btn btn-outline btn-sm" href="../services#pricing">看收費參考</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">接著看</span>
+      <h2 class="section-title">延伸閱讀</h2>
+    </div>
+    <div class="grid grid-3">
+        <article class="card card-flat reveal" style="--rd:0.00s">
+          <h3><a href="membership-dues-reminder">會費催繳訊息怎麼寫？</a></h3>
+          <p class="keep">五則 LINE 範本，改掉括號就能用。</p>
+          <p class="card-foot"><a class="link-arrow" href="membership-dues-reminder">看這篇</a></p>
+        </article>
+        <article class="card card-flat reveal" style="--rd:0.08s">
+          <h3><a href="association-membership-system">協會會員管理系統怎麼選？</a></h3>
+          <p class="keep">換系統前要問的七個問題。</p>
+          <p class="card-foot"><a class="link-arrow" href="association-membership-system">看這篇</a></p>
+        </article>
+        <article class="card card-flat reveal" style="--rd:0.16s">
+          <h3><a href="../services/association-membership">對頻會員通</a></h3>
+          <p class="keep">名冊直接匯入，催繳一次發完。</p>
+          <p class="card-foot"><a class="link-arrow" href="../services/association-membership">看這篇</a></p>
+        </article>
+        <article class="card card-flat reveal" style="--rd:0.24s">
+          <h3><a href="crm-vs-excel-line">用 Excel 或 LINE 記客人，跟 CRM 差在哪？</a></h3>
+          <p class="keep">店家版的同一個問題。</p>
+          <p class="card-foot"><a class="link-arrow" href="crm-vs-excel-line">看這篇</a></p>
+        </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="/">
+          <img src="../assets/logo/synchord-mark.svg" alt="" width="34" height="34" aria-hidden="true">
+          <span class="brand-text"><span class="brand-zh">對頻設計</span><span class="brand-en">tonpair</span></span>
+        </a>
+        <p class="keep">幫你把店與服務好好放上網路，讓想找你的人找得到。網站開發與客製工具的長期夥伴。</p>
+        <p class="footer-hours keep">收攤後才有空慢慢看？沒關係，信半夜寄來也可以，我們不會半夜回，但隔天一定回。</p>
+        <address class="footer-contact">
+          <span class="fc-line"><svg class="fc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>台南市北區大興街226巷37號</span></span>
+          <a class="fc-line" href="tel:0971019763"><svg class="fc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></svg><span>0971-019-763</span></a>
+        </address>
+      </div>
+      <div>
+        <h2>網站導覽</h2>
+        <ul>
+          <li><a href="../about">關於我們</a></li>
+          <li><a href="../services">服務項目</a></li>
+          <li><a href="../portfolio">案例</a></li>
+          <li><a href="../audit">免費官網健檢</a></li>
+          <li><a href="../partner">同業合作</a></li>
+          <li><a href="./">店家知識庫</a></li>
+          <li><a href="../contact">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Google 認證</h2>
+        <ul>
+          <li><a href="../google-education">Google 認證</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 對頻設計. All rights reserved.　·　<a href="../privacy">隱私權政策</a></span>
+      <span class="visit-counter" hidden>累計瀏覽人次 <span id="visitCount"></span></span>
+      <span><a href="mailto:tonpair711@gmail.com">tonpair711@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="contact-fab" role="complementary" aria-label="快速聯絡">
+  <span class="fab-label">線上諮詢</span>
+  <a class="fab-line needs-line" href="https://line.me/R/ti/p/%40007bbtpd" target="_blank" rel="noopener" aria-label="對頻設計 LINE 官方帳號 @007bbtpd" title="LINE 官方帳號（電腦版請搜尋 ID：@007bbtpd）"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.9 3 2.8 6.3 2.8 10.4c0 3.7 3.3 6.8 7.7 7.4.3.1.7.2.8.5.1.3.1.6 0 .9l-.1.8c0 .2-.2.9.8.5s5.3-3.1 7.2-5.3c1.3-1.4 2-2.9 2-4.8C21.2 6.3 17.1 3 12 3z"/></svg></a>
+  <a class="fab-tel" href="tel:0971019763" aria-label="打電話給對頻設計 0971-019-763" title="0971-019-763"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+  <a class="fab-map" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%8C%97%E5%8D%80%E5%A4%A7%E8%88%88%E8%A1%97226%E5%B7%B737%E8%99%9F" target="_blank" rel="noopener" aria-label="對頻設計工作室地址（Google 地圖）" title="台南市北區大興街226巷37號"><img width="160" height="160" src="../assets/icon-gmap-colorful.webp" alt="" loading="lazy" decoding="async"></a>
+  <a class="fab-mail" href="mailto:tonpair711@gmail.com" aria-label="寄信給 tonpair711@gmail.com" title="寄信給 tonpair711@gmail.com"><img width="88" height="66" src="../assets/icon-gmail.svg" alt="" loading="lazy" decoding="async"></a>
+</div>
+<!--email_on--></body>
+</html>

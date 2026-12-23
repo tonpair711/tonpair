@@ -66,6 +66,7 @@
   - [補習班與才藝教室的 LINE 官方帳號與網站](https://tonpair.com/services/cram-school-line-website)：課表、學費、請假、試聽的自動回覆，價格同收費表，做得到與做不到
   - [CRM 客戶管理工具](https://tonpair.com/services/crm)：客戶資料、往來紀錄、標籤、跟進提醒，NT$25,000 起屬客製工具，適合與不適合誰
   - [購物網站製作](https://tonpair.com/services/ecommerce-website)：商品頁、購物車、金流串接、後台與訂單管理，NT$45,000 起，商品約 50 項以內，適合與不適合誰、不含哪些
+  - [對頻會員通：協會會員管理系統](https://tonpair.com/services/association-membership)：協會、公會、社團用的現成系統，會員名冊、批次繳費單、LINE 通知與催繳；年費 100 人以下 NT$6,000、300 人以下 NT$12,000、1,000 人以下 NT$24,000（未稅），免註冊試用 https://crm.tonpair.com/ ；沒有線上刷卡、自動對帳與勞健保代辦
 - [案例](https://tonpair.com/portfolio)
   - [伊登森活 Idun Beauty SPA 品牌官網](https://idun10.pages.dev/)：台南美容 SPA，8 頁形象官網＋SEO 多頁架構
     完整案例說明（一頁式改多頁的原因、做法與交付內容）：[https://tonpair.com/cases/idun-beauty-spa-website](https://tonpair.com/cases/idun-beauty-spa-website)
@@ -96,6 +97,7 @@
 - 主題：AI 搜尋（5 篇）：[https://tonpair.com/knowledge/topic/ai-search](https://tonpair.com/knowledge/topic/ai-search)
 - 主題：LINE 與接單自動化（5 篇）：[https://tonpair.com/knowledge/topic/line-automation](https://tonpair.com/knowledge/topic/line-automation)
 - 主題：客戶管理 CRM（5 篇）：[https://tonpair.com/knowledge/topic/crm](https://tonpair.com/knowledge/topic/crm)
+- 主題：協會與社團會費（3 篇）：[https://tonpair.com/knowledge/topic/association](https://tonpair.com/knowledge/topic/association)
 - [只有 FB 粉專就夠了嗎？粉專、官網、Google 商家檔案差在哪](https://tonpair.com/knowledge/website-vs-fanpage)
 - [台南店家做一個網站要多少錢？費用是怎麼算出來的](https://tonpair.com/knowledge/website-cost)
 - [台南、新營、嘉義找網頁設計怎麼選？平台、工作室、設計公司比較](https://tonpair.com/knowledge/choose-web-designer-tainan-chiayi)：2026
@@ -136,6 +138,9 @@
 - [用 Excel 或 LINE 記客人，跟 CRM 差在哪？](https://tonpair.com/knowledge/crm-vs-excel-line)
 - [小店需要 CRM 嗎？先看這三個判斷訊號](https://tonpair.com/knowledge/small-shop-need-crm)
 - [CRM 跟會員集點系統差在哪？兩個是同一件事嗎](https://tonpair.com/knowledge/crm-vs-membership-system)
+- [會費催繳訊息怎麼寫？五則可以直接複製的 LINE 範本](https://tonpair.com/knowledge/membership-dues-reminder)
+- [會費收繳表 Excel 範本：自動標出誰還沒繳](https://tonpair.com/knowledge/membership-dues-tracker-excel)
+- [協會會員管理系統怎麼選？先看人數，再問七個問題](https://tonpair.com/knowledge/association-membership-system)
 - [美業與預約制工作室，預約該用 LINE、表單、預約平台，還是自己的系統？](https://tonpair.com/knowledge/beauty-booking-options)
 
 ## 常見問題
