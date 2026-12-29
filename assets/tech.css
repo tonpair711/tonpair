@@ -357,6 +357,8 @@ body.home-hero .site-header:not(.scrolled) .brand img { filter: brightness(0) in
   box-shadow: 0 8px 24px -10px rgba(13, 40, 71, 0.5);
 }
 :root:not([data-theme="dark"]) .hero .btn.btn-primary:hover { background: #0e7490; border-color: #0e7490; color: #fff; }
+/* 補成完整外框：.btn-ghost 只有下框線，遇到圓角會變成半圈弧線，看起來像壞掉 */
+.hero .btn.btn-ghost { padding: 13px 28px; border-width: 1px; border-style: solid; }
 :root:not([data-theme="dark"]) .hero .btn.btn-ghost { color: #0d2847; border-color: rgba(13, 40, 71, 0.4); }
 :root:not([data-theme="dark"]) .hero .btn.btn-ghost:hover { border-color: #0e7490; color: #0e7490; }
 :root:not([data-theme="dark"]) .hero .link-arrow { color: #0e7490; }

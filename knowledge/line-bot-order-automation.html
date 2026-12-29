@@ -24,8 +24,8 @@
 <meta name="twitter:description" content="客人在 LINE 問「多少錢」「怎麼訂」，你是不是每次都要放下手邊的事去回？這篇講關鍵字自動回覆怎麼運作、能自動處理哪些事、不能做到哪裡，用我們自己在台南的官方帳號當例子。">
 <meta name="twitter:image" content="https://tonpair.com/assets/og/og-image.png">
 
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=27" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=32">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=28" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=33">
 <script defer src="../assets/main.js?v=18"></script>
 <script defer src="../assets/search.js?v=2"></script>
 
@@ -41,7 +41,7 @@
     "@id": "https://tonpair.com/knowledge/line-bot-order-automation"
   },
   "datePublished": "2026-09-10",
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-29",
   "inLanguage": "zh-Hant-TW",
   "author": {
     "@id": "https://tonpair.com/#organization"
@@ -107,7 +107,7 @@
       "name": "設定自動回覆需要多久，會不會很複雜？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "取決於要設幾組關鍵字、內容要不要做成圖文卡片。純文字回覆設定很快，通常討論好內容一到兩天就能上線；要做成排版過的圖文報價卡（像我們自己帳號那張），會多花一點時間調整版面，但整體還是幾天內能完成的規模，不是幾週的工程。 我們會先問清楚你最常被問到的幾個問題，優先把這些設成自動回覆，而不是一次設一大堆用不到的關鍵字。"
+        "text": "取決於要設幾組關鍵字、內容要不要做成圖文卡片。純文字回覆設定很快，通常討論好內容一到兩天就能上線；要做成排版過的圖文報價卡，會多花一點時間調整版面，但整體還是幾天內能完成的規模，不是幾週的工程。 我們會先問清楚你最常被問到的幾個問題，優先把這些設成自動回覆，而不是一次設一大堆用不到的關鍵字。"
       }
     },
     {
@@ -197,7 +197,7 @@
     <span class="eyebrow">AUTOMATION</span>
     <h1 class="keep">LINE 接單怎麼自動化？台南店家官方帳號關鍵字自動回覆實務</h1>
     <p class="keep">「多少錢」「怎麼訂」「幾點營業」，這幾句話你一天要回幾次？不是客人煩，是同樣的問題本來就會一直出現，只是每次都得放下手邊的事去回。把固定問題交給自動回覆，你從每天回同樣問題的人，變成只處理真正需要你的事的老闆。</p>
-    <p class="page-meta">最後更新：<time datetime="2026-11-26">2026 年 11 月 26 日</time>　·　對頻設計</p>
+    <p class="page-meta">最後更新：<time datetime="2026-12-29">2026 年 12 月 29 日</time>　·　對頻設計</p>
   </div>
 </section>
 
@@ -224,7 +224,7 @@
         <strong style="display:block;color:var(--text);margin-bottom:8px">先講結論</strong>
         <p class="keep answer-line"><strong>LINE 官方帳號的自動回覆，是設定一組關鍵字，客人的訊息只要部分符合，就自動回一段固定內容或一張圖文卡片，不用真人盯著手機。常見用途是回報價、回營業時間、把客人導去點餐或預約頁面。它不是真的聊天機器人，沒辦法理解沒設定過的問題，遇到需要判斷的狀況還是要轉真人接手，但光是把重複問題擋掉，就能省下大半的回覆時間。</strong></p>
         <p class="keep">先說清楚一件事：這裡講的「自動接單」，不是客人在 LINE 上打字就能真的下單成功，而是把接單前那一段最花時間的問答（多少錢、有什麼、怎麼買）交給自動回覆處理，把客人直接帶到能真正下單的地方（表單、點餐頁、或你的收費表）。</p>
-        <p class="keep">我們自己的官方帳號（搜尋 ID <code>@007bbtpd</code> 或掃網站上的 QR Code）用的就是這一套機制，這篇會直接拿它當例子，不是紙上談兵。</p>
+        <p class="keep">也不是每個帳號都該開。我們自己的官方帳號（ID <code>@007bbtpd</code>）只放歡迎訊息與圖文選單，問題由真人回，因為每個案子的需求都不同。每天被問同樣幾題的店，才是自動回覆最適合的對象。</p>
       </div>
 
       <h2 class="reveal" style="border-top:none;padding-top:0">老闆最常問的幾題</h2>
@@ -266,7 +266,7 @@
       <details class="faq-item" id="faq-5">
         <summary>設定自動回覆需要多久，會不會很複雜？</summary>
         <div class="faq-a">
-          <p class="keep">取決於要設幾組關鍵字、內容要不要做成圖文卡片。純文字回覆設定很快，通常討論好內容一到兩天就能上線；要做成排版過的圖文報價卡（像我們自己帳號那張），會多花一點時間調整版面，但整體還是幾天內能完成的規模，不是幾週的工程。</p>
+          <p class="keep">取決於要設幾組關鍵字、內容要不要做成圖文卡片。純文字回覆設定很快，通常討論好內容一到兩天就能上線；要做成排版過的圖文報價卡，會多花一點時間調整版面，但整體還是幾天內能完成的規模，不是幾週的工程。</p>
           <p class="keep">我們會先問清楚你最常被問到的幾個問題，優先把這些設成自動回覆，而不是一次設一大堆用不到的關鍵字。</p>
         </div>
       </details>
@@ -332,7 +332,7 @@
   <section class="section section-soft">
     <div class="wrap-narrow">
       <div class="notice" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
-        <span class="keep" style="flex:1 1 20em">不確定自家網站或 LINE 哪裡卡住客人？留下店名或網址，我們幫你做 6 項檢查，兩個工作天內寄一頁紀錄給你，不推銷。</span>
+        <span class="keep" style="flex:1 1 20em">不確定自家網站或 LINE 哪裡卡住客人？留下店名或網址，我們幫你做 6 項檢查，一個工作天內寄一頁紀錄給你，不推銷。</span>
         <a class="btn btn-primary" href="../audit">免費領取 6 項健檢</a>
       </div>
     </div>
