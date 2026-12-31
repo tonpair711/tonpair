@@ -24,11 +24,13 @@
 <meta name="twitter:description" content="開幕、週年慶、擺攤想讓人停下來？掃 QR Code 就能玩的網頁小遊戲，免下載 App，玩完領優惠券或加 LINE。活動小遊戲製作 NT$25,000 起，適合與不適合誰、抽獎要注意什麼都寫清楚。">
 <meta name="twitter:image" content="https://tonpair.com/assets/og/og-image.png">
 
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=29" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=34">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=30" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=35">
 <script defer src="../assets/main.js?v=18"></script>
 <script defer src="../assets/search.js?v=2"></script>
 
+<link rel="stylesheet" href="../assets/demo.css?v=1">
+<script defer src="../assets/demo.js?v=1"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -192,6 +194,7 @@
           <nav class="ph-toc" aria-label="本頁內容">
             <span class="ph-toc-title">本頁內容</span>
             <ol>
+              <li><a href="#try">先玩一張刮刮卡</a></li>
               <li><a href="#fit">什麼活動適合？</a></li>
               <li><a href="#types">可以做哪些玩法？</a></li>
               <li><a href="#rules">抽獎要注意什麼？</a></li>
@@ -199,7 +202,7 @@
               <li><a href="#faq">常見問題</a></li>
             </ol>
           </nav>
-          <p class="ph-actions"><a class="btn btn-primary" href="../contact?topic=%E5%AE%A2%E8%A3%BD%E5%B7%A5%E5%85%B7%20%2F%20LINE%20Bot">諮詢活動小遊戲</a></p>
+          <p class="ph-actions"><a class="btn btn-primary" href="#try">先玩玩看</a> <a class="btn btn-outline" href="../contact?topic=%E5%AE%A2%E8%A3%BD%E5%B7%A5%E5%85%B7%20%2F%20LINE%20Bot">諮詢活動小遊戲</a></p>
         </div>
       </div>
     </div>
@@ -215,7 +218,31 @@
           <p class="keep">完整價格對照在<a href="../services#pricing">收費參考</a>，估價與諮詢都免費，聊完不一定要合作。習慣用 LINE 的話，<a href="https://line.me/R/ti/p/%40007bbtpd" target="_blank" rel="noopener">直接加 LINE 問</a>（ID：@007bbtpd）。</p>
         </div>
 
-        <h2 id="fit" class="reveal" style="border-top:none;padding-top:0">什麼活動適合？</h2>
+        <h2 id="try" style="border-top:none;padding-top:0">先玩一張刮刮卡</h2>
+        <p class="keep">用手指或滑鼠刮開銀色的地方。下面的店名和獎項可以改成你自己的，卡片會跟著換。</p>
+        <div class="demo" id="scratchDemo">
+          <div class="sc-card">
+            <p class="sc-shop" data-shop>示範小店</p>
+            <p class="sc-sub">週年慶刮刮卡</p>
+            <div class="sc-area">
+              <p class="sc-prize" data-prize aria-live="polite"></p>
+              <canvas aria-hidden="true"></canvas>
+            </div>
+            <p class="sc-note">示範用，不能兌換</p>
+          </div>
+          <div class="demo-form">
+            <div class="field"><label for="scShop">店名</label><input id="scShop" maxlength="12" value="示範小店" autocomplete="off"></div>
+            <div class="field"><label for="scPrize">獎項</label><input id="scPrize" maxlength="14" value="飲料一杯" autocomplete="off"></div>
+            <p class="demo-hint">中獎機會設為二分之一，沒中會出現「謝謝參加」。</p>
+            <div class="demo-btns">
+              <button type="button" class="btn btn-primary btn-sm" data-again>再玩一張</button>
+              <button type="button" class="btn btn-outline btn-sm" data-open>不刮，直接看結果</button>
+            </div>
+          </div>
+        </div>
+        <p class="keep">這張卡片只在你的手機或電腦上跑，沒有記錄任何資料。正式活動還要加上發券、限制次數和兌換方式，費用依這些內容估。</p>
+
+        <h2 id="fit" class="reveal">什麼活動適合？</h2>
         <ul class="keep">
           <li><strong>開幕與週年慶</strong>：玩完拿一張限期優惠券。</li>
           <li><strong>擺攤與展場</strong>：讓路過的人停下來，順便加 LINE。</li>

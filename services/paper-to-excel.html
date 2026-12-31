@@ -24,11 +24,13 @@
 <meta name="twitter:description" content="每天照著手寫訂單、簽收單或報名表重打一次？做一個拍照就能轉成 Excel 的小工具，NT$25,000 起。AI 先讀、人再核對，看不清楚的地方會標出來，先拿你的單據免費試讀。">
 <meta name="twitter:image" content="https://tonpair.com/assets/og/og-image.png">
 
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=29" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=34">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=30" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=35">
 <script defer src="../assets/main.js?v=18"></script>
 <script defer src="../assets/search.js?v=2"></script>
 
+<link rel="stylesheet" href="../assets/demo.css?v=1">
+<script defer src="../assets/demo.js?v=1"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -200,6 +202,7 @@
           <nav class="ph-toc" aria-label="本頁內容">
             <span class="ph-toc-title">本頁內容</span>
             <ol>
+              <li><a href="#try">實際讀一張給你看</a></li>
               <li><a href="#fit">適合哪些工作？</a></li>
               <li><a href="#how">實際怎麼用？</a></li>
               <li><a href="#limit">先講做不到的</a></li>
@@ -207,7 +210,7 @@
               <li><a href="#faq">常見問題</a></li>
             </ol>
           </nav>
-          <p class="ph-actions"><a class="btn btn-primary" href="../contact?topic=%E5%AE%A2%E8%A3%BD%E5%B7%A5%E5%85%B7%20%2F%20LINE%20Bot">拿單據來免費試讀</a></p>
+          <p class="ph-actions"><a class="btn btn-primary" href="#try">看實際讀的結果</a> <a class="btn btn-outline" href="../contact?topic=%E5%AE%A2%E8%A3%BD%E5%B7%A5%E5%85%B7%20%2F%20LINE%20Bot">拿單據來免費試讀</a></p>
         </div>
       </div>
     </div>
@@ -223,7 +226,25 @@
           <p class="keep">完整價格對照在<a href="../services#pricing">收費參考</a>，估價與諮詢都免費，聊完不一定要合作。習慣用 LINE 的話，<a href="https://line.me/R/ti/p/%40007bbtpd" target="_blank" rel="noopener">直接加 LINE 問</a>（ID：@007bbtpd）。</p>
         </div>
 
-        <h2 id="fit" class="reveal" style="border-top:none;padding-top:0">適合哪些工作？</h2>
+        <h2 id="try" style="border-top:none;padding-top:0">實際讀一張給你看</h2>
+        <p class="keep">這是我們做的虛構訂單，字用的是手寫風格字型，故意斜拍、塗改，還蓋了一個印章在數字上。</p>
+        <figure class="r-photo"><img src="../assets/demo/order-stamp.webp" width="1000" height="786" loading="lazy" decoding="async" alt="斜拍的手寫風格訂購單，有五項商品，數量欄有一處塗改，右下方的數字被紅色印章蓋到"></figure>
+        <p class="keep">AI 讀出來的內容如下，讀錯和沒讀到的格子由我們標色：</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="AI 讀出的訂單內容"><table class="cmp-table r-table">
+          <caption class="sr-only">AI 讀出的訂單內容，標出讀錯與沒讀到的格子</caption>
+          <thead><tr><th scope="col">品名</th><th scope="col">規格</th><th scope="col">數量</th><th scope="col">單價</th><th scope="col">備註</th></tr></thead>
+          <tbody>
+            <tr><td>緞帶</td><td>2公分</td><td>14</td><td>75</td><td>酒紅</td></tr>
+            <tr><td>包裝紙</td><td>全開</td><td>110</td><td class="r-unsure">沒讀到<small>AI 有標出來，正確是 7</small></td><td>米白</td></tr>
+            <tr><td>花束卡片</td><td>9x5</td><td>170</td><td>6</td><td>燙金</td></tr>
+            <tr><td>保鮮管</td><td class="r-wrong">2公分<small>AI 沒提醒，正確是 7公分</small></td><td class="r-unsure">沒讀到<small>AI 有標出來，正確是 400</small></td><td>1.7</td><td></td></tr>
+            <tr><td>提籃</td><td>小</td><td class="r-unsure">沒讀到<small>AI 有標出來，正確是 11</small></td><td>127</td><td>週四前到</td></tr>
+          </tbody>
+        </table></div>
+        <p class="keep">塗改的 110 讀對了，被蓋到的數字沒讀到。最要小心的是「7 公分」讀成「2 公分」，<strong>AI 沒有提醒</strong>。所以每一筆都要有人對過，這一步不能省。</p>
+        <p class="keep">同一次我們讀了三張，共 87 格。沒有蓋章的兩張，58 格全對；這一張 29 格錯了 4 格。這只是三張虛構單據的結果，真人的字會更難讀，要用你的單據試過才算數。</p>
+
+        <h2 id="fit" class="reveal">適合哪些工作？</h2>
         <ul class="keep">
           <li><strong>手寫訂單</strong>：品名、數量、交期，現在要有人照著打進電腦。</li>
           <li><strong>簽收單與送貨單</strong>：每天一疊，月底要對帳才開始整理。</li>

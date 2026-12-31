@@ -24,11 +24,13 @@
 <meta name="twitter:description" content="報價單、合約、通知單每次都複製舊檔再改？把固定格式做成範本，填好客戶與品項就產生 Word、Excel 或 PDF，自動化腳本 NT$10,000 起，減少漏改日期和客戶名稱。">
 <meta name="twitter:image" content="https://tonpair.com/assets/og/og-image.png">
 
-<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=29" crossorigin>
-<link rel="stylesheet" href="../assets/style.css?v=34">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/tonpair-notosanstc-vf.woff2?v=30" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=35">
 <script defer src="../assets/main.js?v=18"></script>
 <script defer src="../assets/search.js?v=2"></script>
 
+<link rel="stylesheet" href="../assets/demo.css?v=1">
+<script defer src="../assets/demo.js?v=1"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -210,6 +212,7 @@
           <nav class="ph-toc" aria-label="本頁內容">
             <span class="ph-toc-title">本頁內容</span>
             <ol>
+              <li><a href="#try">先開一張報價單</a></li>
               <li><a href="#fit">哪些文件適合？</a></li>
               <li><a href="#how">做好之後怎麼用？</a></li>
               <li><a href="#prepare">你要準備什麼？</a></li>
@@ -217,7 +220,7 @@
               <li><a href="#faq">常見問題</a></li>
             </ol>
           </nav>
-          <p class="ph-actions"><a class="btn btn-primary" href="../contact?topic=%E8%87%AA%E5%8B%95%E5%8C%96%E8%85%B3%E6%9C%AC">諮詢文件自動產生</a></p>
+          <p class="ph-actions"><a class="btn btn-primary" href="#try">先開一張試試</a> <a class="btn btn-outline" href="../contact?topic=%E8%87%AA%E5%8B%95%E5%8C%96%E8%85%B3%E6%9C%AC">諮詢文件自動產生</a></p>
         </div>
       </div>
     </div>
@@ -233,7 +236,35 @@
           <p class="keep">完整價格對照在<a href="../services#pricing">收費參考</a>，估價與諮詢都免費，聊完不一定要合作。習慣用 LINE 的話，<a href="https://line.me/R/ti/p/%40007bbtpd" target="_blank" rel="noopener">直接加 LINE 問</a>（ID：@007bbtpd）。</p>
         </div>
 
-        <h2 id="fit" class="reveal" style="border-top:none;padding-top:0">哪些文件適合？</h2>
+        <h2 id="try" style="border-top:none;padding-top:0">先開一張報價單</h2>
+        <p class="keep">改這些欄位，報價單會立刻跟著變，小計和稅額自動算。可以直接列印，或在列印畫面存成 PDF。</p>
+        <div class="demo" id="quoteDemo">
+          <div class="demo-form">
+            <div class="field"><label for="qFrom">你的公司或店名</label><input id="qFrom" maxlength="20" value="示範印刷行" autocomplete="off"></div>
+            <div class="field"><label for="qTo">客戶名稱</label><input id="qTo" maxlength="20" value="範例餐廳" autocomplete="off"></div>
+            <fieldset class="q-items"><legend>品項、數量、單價</legend>
+              <div class="q-row"><input aria-label="品項 1" maxlength="16" value="菜單"><input aria-label="數量 1" inputmode="numeric" maxlength="6" value="50"><input aria-label="單價 1" inputmode="decimal" maxlength="8" value="18"></div>
+              <div class="q-row"><input aria-label="品項 2" maxlength="16" value="名片"><input aria-label="數量 2" inputmode="numeric" maxlength="6" value="2"><input aria-label="單價 2" inputmode="decimal" maxlength="8" value="350"></div>
+              <div class="q-row"><input aria-label="品項 3" maxlength="16" value=""><input aria-label="數量 3" inputmode="numeric" maxlength="6" value=""><input aria-label="單價 3" inputmode="decimal" maxlength="8" value=""></div>
+            </fieldset>
+            <p class="demo-warn" data-warn role="status"></p>
+            <button type="button" class="btn btn-primary btn-sm" data-print>列印或存成 PDF</button>
+          </div>
+          <div class="q-sheet" data-sheet>
+            <p class="q-from" data-from>示範印刷行</p>
+            <p class="q-title">報價單</p>
+            <p class="q-meta">客戶：<span data-to>範例餐廳</span></p>
+            <p class="q-meta">日期：<span data-date></span></p>
+            <p class="q-meta">有效期限：<span data-until></span></p>
+            <table><thead><tr><th scope="col">品項</th><th scope="col">數量</th><th scope="col">單價</th><th scope="col">金額</th></tr></thead><tbody data-rows></tbody></table>
+            <p class="q-sum">小計 <span data-sub></span></p>
+            <p class="q-sum">營業稅 5% <span data-tax></span></p>
+            <p class="q-sum q-total">總計 <span data-total></span></p>
+          </div>
+        </div>
+        <p class="keep">你填的內容只留在這個畫面，不會傳給我們。正式做的時候，會換成你公司原本的格式，品項和單價從你的試算表帶進來。</p>
+
+        <h2 id="fit" class="reveal">哪些文件適合？</h2>
         <ul class="keep">
           <li><strong>報價單與訂購單</strong>：品項、單價、數量填好，小計和稅額自動算。</li>
           <li><strong>合約與同意書</strong>：條文不變，只換對方名稱、日期與金額。</li>

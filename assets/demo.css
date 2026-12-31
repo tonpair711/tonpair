@@ -1,0 +1,45 @@
+/* 服務頁的示範區塊，只有有示範的頁面會載入。顏色走 style.css 的變數 */
+.demo { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); align-items: start; margin: 24px 0; padding: 24px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius); }
+.demo .field { margin-bottom: 16px; }
+.demo .field input, .q-row input { background: var(--card); font-size: 16px; }
+.prose .demo-hint { font-size: .9rem; margin-bottom: 16px; }
+.prose .demo-warn { font-size: .92rem; color: var(--text); font-weight: 600; margin: 0 0 12px; min-height: 1.6em; }
+.demo-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.sc-card { background: #0d2847; border-radius: var(--radius); padding: 24px 20px 16px; text-align: center; }
+.prose .sc-card p { margin: 0; }
+.prose .sc-shop { color: #fff; font-size: 1.35rem; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
+.prose .sc-sub { color: #cfdcec; font-size: .95rem; }
+.sc-area { position: relative; height: 150px; margin: 16px 0 10px; background: #fff; border-radius: 10px; overflow: hidden; display: grid; place-items: center; }
+.prose .sc-prize { color: #0d2847; font-size: 1.45rem; font-weight: 700; line-height: 1.4; padding: 0 12px; overflow-wrap: anywhere; }
+.sc-area canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.sc-area.done canvas { opacity: 0; pointer-events: none; transition: opacity .35s; }
+.prose .sc-note { color: #cfdcec; font-size: .85rem; }
+
+.q-items { border: 0; padding: 0; margin: 0 0 12px; min-width: 0; }
+.q-items legend { font-size: .9rem; font-weight: 500; margin-bottom: 8px; padding: 0; }
+.q-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1.2fr); gap: 8px; margin-bottom: 8px; }
+.q-row input { width: 100%; min-width: 0; font-family: inherit; color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 11px 10px; }
+.q-row input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+/* 報價單是一張紙，深色模式也維持白底黑字 */
+.q-sheet { background: #fff; color: #17202b; border: 1px solid #c9d0d8; border-radius: 4px; padding: 26px 20px; min-width: 0; }
+.prose .q-sheet p, #qPrint p { color: #17202b; margin: 0; font-size: .92rem; line-height: 1.8; overflow-wrap: anywhere; }
+.prose .q-sheet .q-from, #qPrint .q-from { font-weight: 700; font-size: 1.05rem; }
+.prose .q-sheet .q-title, #qPrint .q-title { text-align: center; font-size: 1.35rem; font-weight: 700; margin: 6px 0 12px; }
+.q-sheet table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: .9rem; table-layout: fixed; }
+.q-sheet th, .q-sheet td { border-bottom: 1px solid #c9d0d8; padding: 8px 4px; text-align: right; color: #17202b; overflow-wrap: anywhere; }
+.q-sheet th:first-child, .q-sheet td:first-child { text-align: left; width: 34%; }
+.prose .q-sheet .q-sum, #qPrint .q-sum { display: flex; justify-content: space-between; }
+.prose .q-sheet .q-total, #qPrint .q-total { font-weight: 700; font-size: 1.1rem; border-top: 2px solid #17202b; margin-top: 6px; padding-top: 6px; }
+#qPrint { display: none; }
+@media print {
+  html.q-print body > *:not(#qPrint) { display: none !important; }
+  html.q-print #qPrint { display: block; border: 0; }
+}
+
+.r-photo { margin: 20px 0; }
+.r-photo img { width: 100%; height: auto; display: block; border-radius: var(--radius); }
+.r-table td { color: var(--text); }
+.r-table small { display: block; font-size: .8rem; line-height: 1.5; }
+.r-table .r-unsure { background: #fff3c4; color: #4a3500; }
+.r-table .r-wrong { background: #ffd9d6; color: #6b1010; font-weight: 700; }
