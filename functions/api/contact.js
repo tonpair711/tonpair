@@ -30,6 +30,33 @@ const MAX = {
   topic: 100, pains: 500, message: 5000
 };
 
+// 正常的詢問最多幾十 KB（訊息上限 5000 字），超過就不收
+const MAX_BODY = 64 * 1024;
+// 同一個 IP 十分鐘內最多寄 5 封。用 Cloudflare 邊緣快取計數，不必另外開資料庫；
+// 計數是「各機房各算各的」，擋得住連續灌信，擋不住分散各地的大量攻擊。
+const LIMIT = 5;
+const WINDOW_SEC = 600;
+
+async function overLimit(request) {
+  const ip = request.headers.get('CF-Connecting-IP');
+  if (!ip || typeof caches === 'undefined') return false;
+  try {
+    const key = new Request(new URL('/api/contact-limit/' + encodeURIComponent(ip), request.url).toString());
+    const hit = await caches.default.match(key);
+    const now = Date.now();
+    let rec = hit ? await hit.json() : null;
+    if (!rec || now - rec.start > WINDOW_SEC * 1000) rec = { start: now, n: 0 };
+    if (rec.n >= LIMIT) return true;
+    rec.n += 1;
+    await caches.default.put(key, new Response(JSON.stringify(rec), {
+      headers: { 'Content-Type': 'application/json', 'Cache-Control': 'max-age=' + WINDOW_SEC }
+    }));
+  } catch (err) {
+    console.error('rate_limit_error: ' + err);   // 計數壞掉時放行，不要擋到真的客人
+  }
+  return false;
+}
+
 // 只導出 onRequest 一個進入點：同時導出 onRequest 與 onRequestPost 時，
 // 哪一個優先在 Pages 的行為不夠明確，直接在裡面判斷方法最保險。
 export async function onRequest({ request, env }) {
@@ -44,10 +71,19 @@ export async function onRequest({ request, env }) {
   }
 
   // 前端送的是 text/plain（避免 CORS 預檢），所以不能用 request.json() 判斷 content-type
+  if (Number(request.headers.get('Content-Length')) > MAX_BODY) {
+    return json({ ok: false, error: 'too_large' }, 413);
+  }
   let body;
   try {
-    body = JSON.parse(await request.text());
+    const raw = await request.text();
+    if (raw.length > MAX_BODY) return json({ ok: false, error: 'too_large' }, 413);
+    body = JSON.parse(raw);
   } catch {
+    return json({ ok: false, error: 'bad_json' }, 400);
+  }
+  // null、數字、陣列也是合法 JSON，但不是表單
+  if (!body || typeof body !== 'object' || Array.isArray(body)) {
     return json({ ok: false, error: 'bad_json' }, 400);
   }
 
@@ -59,6 +95,8 @@ export async function onRequest({ request, env }) {
   const f = {};
   for (const k of Object.keys(MAX)) {
     f[k] = typeof body[k] === 'string' ? body[k].trim().slice(0, MAX[k]) : '';
+    // 除了訊息以外都是單行欄位：換行會跑進信件主旨，先壓成空白
+    if (k !== 'message') f[k] = f[k].replace(/[\r\n\t]+/g, ' ');
   }
 
   if (!f.name || !f.email) {
@@ -94,6 +132,10 @@ export async function onRequest({ request, env }) {
       console.warn('turnstile_rejected: ' + JSON.stringify(verify['error-codes'] || []));
       return json({ ok: false, error: 'verify_failed' }, 403);
     }
+  }
+
+  if (await overLimit(request)) {
+    return json({ ok: false, error: 'too_many' }, 429);
   }
 
   // 轉給 Apps Script 寄信

@@ -183,8 +183,11 @@
       // 沒有設定端點時，維持原本的 mailto 行為（端點掛掉也永遠有這條路可走）
       if (!endpoint) { openMail(); show(fallback); return; }
 
-      // 機器人：填了隱藏欄位，或載入後 3 秒內就送出
-      if (d.get('website') || Date.now() - loadedAt < 3000) { show(ok); return; }
+      // 機器人：填了隱藏欄位
+      if (d.get('website')) { show(ok); return; }
+      // 載入後 3 秒內就送出：可能是機器人，也可能是瀏覽器自動填好的真人。
+      // 等滿 3 秒再真的送，不可以假裝成功（2026-12-31 以前會這樣，客人以為送出了）
+      var hold = Math.max(0, 3000 - (Date.now() - loadedAt));
 
       var payload = {
         name: d.get('name') || '',
@@ -214,13 +217,15 @@
         else { show(fallback); openMail(); }
       }
       // 端點沒回應就別讓使用者一直等，8 秒後改走 mailto
-      var timer = setTimeout(function () { finish(false); }, 8000);
+      var timer = setTimeout(function () { finish(false); }, hold + 8000);
 
       // text/plain 不會觸發 CORS 預檢，Apps Script 才收得到
-      fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(payload)
+      new Promise(function (go) { setTimeout(go, hold); }).then(function () {
+        return fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
       }).then(function (r) {
         clearTimeout(timer);
         finish(r.ok);

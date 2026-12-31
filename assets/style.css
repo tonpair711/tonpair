@@ -1035,7 +1035,7 @@ table.price-table { width: 100%; border-collapse: collapse; min-width: 640px; fo
 .field .req { color: var(--gold); }
 .field input, .field select, .field textarea {
   width: 100%;
-  font: inherit; font-size: 0.95rem;
+  font: inherit; font-size: 16px;   /* 小於 16px 時 iPhone 點進去會自動放大畫面 */
   color: var(--text);
   background: var(--bg);
   border: 1px solid var(--line);
@@ -1716,3 +1716,28 @@ p, li, td, figcaption, blockquote { text-wrap: pretty; }
 .footer-bottom a[href$="privacy"] { text-decoration: underline; text-underline-offset: 3px; }
 .share-box .share-btn { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius, 14px); padding: 8px 18px; font: inherit; font-size: .92rem; cursor: pointer; }
 .share-box .share-btn:hover { border-color: var(--gold-pure); }
+
+/* 360 寬手機：頁首按鈕加起來會超出畫面 10px（2026-12-31 商用檢查） */
+@media (max-width: 374px) {
+  .header-inner { padding: 12px 10px; gap: 5px; }
+  .brand img { width: 28px; height: 28px; }
+  .brand-zh { font-size: 1rem; }
+  .nav-cta { padding: 8px 9px; font-size: 0.78rem; }
+}
+@media (max-width: 345px) { #themeToggle { display: none; } }
+.site-ver { white-space: nowrap; }
+
+/* 小手機的比較表與頁尾（2026-12-31 商用檢查）：第一欄准許換行，表格才不會把整頁撐寬 */
+@media (max-width: 400px) {
+  .cmp-table { font-size: 0.8rem; }
+  .cmp-table th, .cmp-table td { padding: 9px 4px; }
+  .cmp-table tbody th { white-space: normal; min-width: 4em; }
+}
+.footer-about { min-width: 0; }
+.fc-copy { min-height: 40px; }
+@media (max-width: 345px) {
+  .channel-list li { flex-wrap: wrap; }
+  .link-arrow { white-space: normal; }
+  .nav-cta { font-size: 0.74rem; padding: 8px 7px; }
+  .brand img { display: none; }
+}
