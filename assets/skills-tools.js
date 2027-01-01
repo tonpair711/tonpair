@@ -60,8 +60,10 @@
   };
   if (typeof module !== 'undefined') { module.exports = calc; return; }
 
-  // 試算表單要解鎖後才出現，所以等 skills.js 通知
-  document.addEventListener('sk:open', function () { Array.prototype.forEach.call(document.querySelectorAll('.sk-tool'), function (form) {
+  // 試算表單要解鎖後才出現。解鎖可能比這支檔案下載完還早，所以通知時做一次、載入完也做一次
+  function init() { Array.prototype.forEach.call(document.querySelectorAll('.sk-tool'), function (form) {
+    if (form.dataset.ready) return;
+    form.dataset.ready = '1';
     var out = form.querySelector('.sk-out');
     function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
     function run() {
@@ -80,5 +82,7 @@
     form.addEventListener('input', run);
     form.addEventListener('submit', function (e) { e.preventDefault(); });
     run();
-  }); });
+  }); }
+  document.addEventListener('sk:open', init);
+  init();
 })(this);
