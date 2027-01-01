@@ -44,6 +44,7 @@
 - 會員集點系統快速部署：NT$38,000 起（部署＋換品牌＋教學，不含功能客製）
 - 自動化腳本：NT$10,000 起
 - 網站維護方案：NT$3,000／月 起
+- 短影音與影片製作、Logo 名片與視覺設計、簡報製作與 AI 上手課：看過內容再報價
 - 網站 × LINE × 自動化 整合方案：NT$50,000 起（形象官網＋LINE 官方帳號建置設定＋一支自動化腳本或客製工具＋上線後 3 個月維護）
 估價前免費諮詢。詳細表格：[收費表](https://tonpair.com/services#pricing)
 
@@ -54,6 +55,15 @@
 - [首頁](https://tonpair.com/)
 - [關於我們](https://tonpair.com/about)
 - [服務項目](https://tonpair.com/services)
+  - [能力總表](https://tonpair.com/services/what-we-do)：全部項目的用途、參考起價、有沒有公開案例，以及不接的案子，先看這頁
+  - [AI 代理搜尋健檢](https://tonpair.com/services/ai-agent-search)：檢查收錄、可讀性、結構化資料與表單能否操作，NT$9,800 起，不保證被推薦
+  - [Google 商家檔案代辦](https://tonpair.com/services/google-business-profile)：建檔或權限整理加評論邀請頁，NT$4,800 起，不需要店家的 Google 密碼
+  - [會員集點系統](https://tonpair.com/services/loyalty-points)：掃 QR Code 累點、免下載 App，NT$38,000 起，案例喜翻親子感統遊戲空間
+  - [網站改版與增修](https://tonpair.com/services/website-redesign)：手機版、過期內容、舊網址轉址，NT$12,000 起
+  - [自動化腳本](https://tonpair.com/services/automation-scripts)：表單進試算表、合併檔案、到期提醒、定時報表，NT$10,000 起
+  - [短影音與影片製作](https://tonpair.com/services/short-video)：長片剪短片、上中文字幕、操作教學，看過素材再報價，不到場拍攝
+  - [Logo、名片與視覺設計](https://tonpair.com/services/graphic-design)：Logo、名片、海報、社群圖，看過需求再報價，印刷另計
+  - [簡報製作與 AI 上手課](https://tonpair.com/services/slides-ai-training)：可自己修改的簡報檔與公司、店家的 AI 課，依頁數、人數、時數報價
   - [SEO／AEO／GEO 搜尋與 AI 能見度](https://tonpair.com/services/seo-aeo-geo)：三者差別、實際做法九項、包含在哪些方案裡、不承諾排名
   - [一頁式網站製作](https://tonpair.com/services/one-page-website)：NT$8,800 起，包含項目、適合誰、要準備什麼、流程與加購
   - [形象官網製作](https://tonpair.com/services/business-website)：約 5～7 頁 NT$25,000 起，每項服務各自一頁、真實案例、產權歸店家
