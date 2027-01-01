@@ -23,3 +23,7 @@ https://www.tonpair.com/* https://tonpair.com/:splat 301
 /cases/hunglun-website.html /portfolio 301
 /cases/loverolling-member-system.html /cases/xifun-website-member-system 301
 /gemini-education.html /google-education 301
+
+# 技能庫搬到獨立網站（2027-01-02）
+/skills https://skills.tonpair.com/ 301
+/skills/* https://skills.tonpair.com/:splat 301

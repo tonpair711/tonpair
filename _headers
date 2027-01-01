@@ -51,11 +51,3 @@
   Cache-Control: public, max-age=31536000, immutable
 /assets/demo.js
   Cache-Control: public, max-age=31536000, immutable
-
-# 技能庫（2027-01-01），改檔要升 ?v=N（版號在 _build/build_skills.py）
-/assets/skills.css
-  Cache-Control: public, max-age=31536000, immutable
-/assets/skills.js
-  Cache-Control: public, max-age=31536000, immutable
-/assets/skills-tools.js
-  Cache-Control: public, max-age=31536000, immutable
