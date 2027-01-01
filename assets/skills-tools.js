@@ -60,7 +60,8 @@
   };
   if (typeof module !== 'undefined') { module.exports = calc; return; }
 
-  Array.prototype.forEach.call(document.querySelectorAll('.sk-tool'), function (form) {
+  // 試算表單要解鎖後才出現，所以等 skills.js 通知
+  document.addEventListener('sk:open', function () { Array.prototype.forEach.call(document.querySelectorAll('.sk-tool'), function (form) {
     var out = form.querySelector('.sk-out');
     function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
     function run() {
@@ -79,5 +80,5 @@
     form.addEventListener('input', run);
     form.addEventListener('submit', function (e) { e.preventDefault(); });
     run();
-  });
+  }); });
 })(this);

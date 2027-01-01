@@ -1,5 +1,5 @@
 /**
- * /api/skills：技能庫上鎖內容（Cloudflare Pages Function，2027-01-01）
+ * /api/skills：技能庫上鎖內容，前三篇以外整篇都在這裡（Cloudflare Pages Function，2027-01-01）
  *
  *   POST {password}   密碼對就發登入 cookie
  *   GET  ?id=代號      有有效 cookie 才回完整內容（HTML 片段）
@@ -80,6 +80,7 @@ async function read(request, env) {
     return json({ ok: false, error: 'locked' }, 401);
   }
   const id = new URL(request.url).searchParams.get('id') || '';
+  if (!id) return json({ ok: true });   // 首頁只問「有沒有登入」
   if (!Object.hasOwn(LOCKED, id)) return json({ ok: false, error: 'not_found' }, 404);
   const buf = unb64(LOCKED[id]);
   const key = await crypto.subtle.importKey('raw', unb64(env.SKILLS_KEY), 'AES-GCM', false, ['decrypt']);
